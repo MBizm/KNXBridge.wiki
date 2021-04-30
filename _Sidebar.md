@@ -13,6 +13,6 @@
 ## Credits
 
 - Frédéric Mantegazza - former webpage: http://www.pknyx.org
-- [Matthias Ulrichs - Link to KNXD Project Page](https://github.com/smurfix/knxd)
-- [Michael Bernhardt - author of KNXBridge](https://github.com/MBizm/KNXBridge)
+- Matthias Ulrichs - [Link to KNXD Project Page](https://github.com/smurfix/knxd)
+- Michael Bernhardt - [Link to KNXBridge Project Page](https://github.com/MBizm/KNXBridge)
 
