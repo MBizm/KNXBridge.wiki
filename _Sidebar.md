@@ -1,0 +1,12 @@
+## Introduction
+
+[About KNXBridge](https://github.com/MBizm/KNXBridge/wiki)
+[Prerequisites](https://github.com/MBizm/KNXBridge/wiki/Prerequisites)
+[Installing KNXBridge](https://github.com/MBizm/KNXBridge/wiki/Installation)
+
+## Model your devices
+
+[Configuration of appliances](https://github.com/MBizm/KNXBridge/wiki/Configuration-of-appliances)
+[Configuration of endpoints](https://github.com/MBizm/KNXBridge/wiki/Configuration-of-endpoints)
+[Examples](https://github.com/MBizm/KNXBridge/wiki/Examples)
+
